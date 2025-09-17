@@ -17,7 +17,7 @@ Antecipar melhorias pensando na futura projeção 4.0 do QGIS.
 
 Clone o repositório:
 
-git clone https://github.com/seuusuario/seuprojeto.git
+git clone https://github.com/JohnWRRC/precision_zonesJohnContrib
 
 
 Abra o projeto no QGIS com Qt6.
